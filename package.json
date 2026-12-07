@@ -1,0 +1,25 @@
+{
+  "name": "budget-manager",
+  "version": "1.0.0",
+  "description": "Multi-currency budget app with SQLite persistence and AI intelligence",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "sqlite",
+    "finance"
+  ],
+  "author": "Abrham",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0"
+  }
+}
